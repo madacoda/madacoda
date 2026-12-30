@@ -25,13 +25,13 @@
 {
   "current_role": "Lead Developer @ Pixelogic Studio",
   "previous_role": "Technical Architect @ PT Permodalan Nasional Madani (70k+ employee HR platform)",
-  "experience": "6+ years in Go, PHP, and Node.js ecosystems",
+  "experience": "6+ years in Go, Node.js, and PHP ecosystems",
   "focus": [
     "System Architecture",
     "Performance Optimization",
     "Scalable Backend Services"
   ],
-  "ask_me_about": ["Go", "Laravel", "Microservices", "Database Optimization"]
+  "ask_me_about": ["Go", "Node.js", "PostgreSQL", "Redis", "System Architecture"]
 }
 ```
 
@@ -82,7 +82,7 @@
 
 | Preview | Project & Description |
 | :--- | :--- |
-| <img src="./assets/sepatucompassi.png" width="300" /> | 🛒 <a href="https://sepatucompass.com" target="_blank"><b>Sepatu Compass</b></a><br/><br/>Backend for webstore platform, enhancing online sales and customer engagement for a popular shoe brand. |
+| <img src="./assets/sepatucompassi.png" width="300" /> | 🛒 <a href="https://sepatucompass.com" target="_blank"><b>Sepatu Compass</b></a><br/><br/>Story and collaboration backend modules on Goodcommerce's shared multi-storefront e-commerce platform. |
 | <img src="./assets/sekuya.png" width="300" /> | 🎮 <a href="https://sekuya.io" target="_blank"><b>Sekuya</b></a><br/><br/>Digital platform for the Sekuya game aiming toward gamers, tech enthusiasts, and crypto. |
 | <img src="./assets/froyonion.png" width="300" /> | 📰 <a href="https://www.froyonion.com" target="_blank"><b>Froyonion</b></a><br/><br/>News platform for a youth media company focusing on engaging articles and multimedia. |
 | <img src="./assets/wbspelindo.png" width="300" /> | 🏢 <a href="https://pelindobersih.pelindo.co.id" target="_blank"><b>Pelindo Whistleblowing System</b></a><br/><br/>Confidential anti-fraud whistleblowing and case-tracking platform integrated with KPK's AROMA system. |
